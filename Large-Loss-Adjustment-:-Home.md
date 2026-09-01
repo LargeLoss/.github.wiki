@@ -1,5 +1,7 @@
 A collection of pages explaining the toolset **Loss Adjustment KB**!
 
+
+# Large Loss Adjustment : The Loss Adjuster & Stakeholder Scope
 This diagram defines the people - the **ACTORS**,  who interact with the toolset through the life of an insurance claim.
 
 ## The People (Actors)
