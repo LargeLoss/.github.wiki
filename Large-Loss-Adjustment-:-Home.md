@@ -1,9 +1,14 @@
-# Harnessing Advanced Technology to Empower Loss Adjusting Expertise
-Welcome to the wiki. 
-Here we set out how we leverage leading-edge technology, combining high precision seek and retrieve with automated reasoning, unlocking structure and maximise your most valuable asset: your collective domain knowledge.
+# Solving Time v High-Stakes Decision Making
+Our offering seeks to harness advanced technology to empower loss adjusting expertise.
 
-Complementing human judgment, our offering serves as a high-speed technical assistant. 
-Decades of policy precedent, engineering data, and market standards directly at your fingertips and those of your trusted colleagues.
+It combines high-precision seek and retrieval mechanisms with automated reasoning, unlocking structure and maximizing an organization's most valuable asset: its collective domain knowledge.
+
+## The Vision: 
+Unlock time for adjusters and supporting colleagues, managing their own caseloads to focus on the details and decision-making that only humans can perform.
+
+Designed to complement human expertise, the platform acts as a powerful technical assistant. It retains an endless memory of all data made available across past, present, and company-wide records. It rapidly retrieves key insights, decision-making facts, figures, blueprints, and reports, providing the concrete evidence required to substantiate every claim decision.
+
+Decades of policy precedent, engineering benchmarks, and industry standards become accessible to adjusters and their trusted colleagues.
 
 ## Core Platform Capabilities
 * Instant Information Retrieval: Access thousands of pages of complex policy wordings (MAR 91, WELCAR 2001, P&I Rules), class society standards, and technical schematics in seconds.
